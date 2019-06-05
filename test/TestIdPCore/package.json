@@ -3,10 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "devDependencies": {
-    "gulp": "3.8.11",
-    "gulp-concat": "2.5.2",
-    "gulp-cssmin": "0.1.7",
-    "gulp-uglify": "1.2.0",
-    "rimraf": "2.2.8"
+    "bootstrap": "4.3.1",
+    "jquery": "3.4.1",
+    "popper.js": "^1.14.7"
   }
 }
